@@ -1,0 +1,1 @@
+# KomponentyKubernetes2512
